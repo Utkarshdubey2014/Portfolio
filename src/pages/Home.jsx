@@ -282,7 +282,7 @@ function Home() {
                     color="#22262a"
                     points={elitcelerInfo}
                     companyname="Microsoft and Linkedin"
-                    links="https://www.linkedin.com/learning/certificates/de9a1a775b3b9a4dacb99491ddbfd0a5b8f86515c708ff0d652d807afc0cd"
+                    links="https://www.linkedin.com/learning/certificates/de9a1a775b3b9a4dacb99491ddbfd0a5b8f86515c708ff0d652d807afc0cdbc7"
                     companylogo={<img className='w-[120px] h-[120px] text-[var(--white-secondary)]' src={M} alt='Company Logo' />}
                   />
 
