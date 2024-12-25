@@ -31,9 +31,9 @@ import M from "../assets/microsoft.png"
 import Mn from "../assets/linkedin (1).png"
 
 import BSNL from "../assets/BSNL.png"
-import kul from "../assets/kul.jpg"
-import cap from "../assets/cap.jpg"
-import tkit from "../assets/tkit.jpg"
+// import kul from "../assets/kul.jpg"
+// import cap from "../assets/cap.jpg"
+// import tkit from "../assets/tkit.jpg"
 
 import Expandable from '../components/Expandable'
 
@@ -239,7 +239,7 @@ function Home() {
 
                 <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-3 gap-y-3 mt-6 mb-10' >
 
-                  <ExperienceCard role="Internship" duration="June 2022 - July 2022" color="#1E1E1E" points={nfcInfo} companyname="BSNL" companylogo={<img className='w-[120px] h-[120px] text-[var(--white-secondary)] p-4' src={BSNL} alt='Company Logo' />} />
+                  <ExperienceCard role="Internship" duration="June 2022 - July 2022" color="#1E1E1E" points={nfcInfo} companyname="BSNL" links1="https://drive.google.com/file/d/16tj4h9e6yc3EFayb5PmJRqHGJFxxiqWW/view?usp=share_link" companylogo={<img className='w-[120px] h-[120px] text-[var(--white-secondary)] p-4' src={BSNL} alt='Company Logo'  />} />
 
                 </div>
 
