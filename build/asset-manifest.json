@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.3d438404.css",
-    "main.js": "/static/js/main.e71b3534.js",
+    "main.css": "/static/css/main.d87936a8.css",
+    "main.js": "/static/js/main.c6d4dedd.js",
     "static/js/787.749b4a44.chunk.js": "/static/js/787.749b4a44.chunk.js",
     "static/media/hero-bg.jpg": "/static/media/hero-bg.a7257e7fbff66d7fb7cc.jpg",
     "static/media/django (1).png": "/static/media/django (1).c58124ce75172650feda.png",
@@ -23,15 +23,14 @@
     "static/media/express.png": "/static/media/express.d61ef3d53f792ced8df2.png",
     "static/media/linkedin (1).png": "/static/media/linkedin (1).17e919bb623c20be8b80.png",
     "static/media/Ardunio.jpeg": "/static/media/Ardunio.fe77c30f39376dffe92b.jpeg",
-    "static/media/tkit.jpg": "/static/media/tkit.f0f8aaf13d08d3691075.jpg",
     "static/media/microsoft.png": "/static/media/microsoft.ba4e78a2401663b242a2.png",
     "index.html": "/index.html",
-    "main.3d438404.css.map": "/static/css/main.3d438404.css.map",
-    "main.e71b3534.js.map": "/static/js/main.e71b3534.js.map",
+    "main.d87936a8.css.map": "/static/css/main.d87936a8.css.map",
+    "main.c6d4dedd.js.map": "/static/js/main.c6d4dedd.js.map",
     "787.749b4a44.chunk.js.map": "/static/js/787.749b4a44.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.3d438404.css",
-    "static/js/main.e71b3534.js"
+    "static/css/main.d87936a8.css",
+    "static/js/main.c6d4dedd.js"
   ]
 }

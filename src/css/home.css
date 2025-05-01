@@ -4,10 +4,12 @@
   width: 100%;
   background-size: cover;
 }
+
 .project-info {
   opacity: 0;
   transition: opacity 300ms;
 }
+
 .group:hover {
   cursor: pointer;
 }
@@ -15,6 +17,7 @@
 .group:hover .project-info {
   opacity: 1;
 }
+
 .gitintouchBTN {
   background: linear-gradient(
     to right,
@@ -26,14 +29,17 @@
   transition: 0.2s ease-in-out;
   border: 1px solid transparent;
 }
+
 .gitintouchBTN:hover {
   background: none;
   border: 1px solid var(--white-primary);
   transform: translateY(-3px);
 }
+
 .connectBTN {
   transition: 0.3s ease-in-out;
 }
+
 .connectBTN:hover {
   border: none;
   transform: translateY(-3px);
@@ -45,6 +51,54 @@
     #ffa84b 100%
   );
 }
+
 .project-section::-webkit-scrollbar {
   display: none;
+}
+
+/* ===== What I Do Section Image Hover Effects ===== */
+.skill-image-container {
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.skill-image-container:hover {
+  transform: translateY(-5px) scale(1.1);
+}
+
+.skill-image-container::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(
+    to right,
+    #b16cea 1%,
+    #ff5e69 71%,
+    #ff8a56 91%,
+    #ffa84b 100%
+  );
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease;
+}
+
+.skill-image-container:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.image-frame {
+  transition: all 0.3s ease;
+}
+
+.skill-image-container:hover .image-frame {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Optional: Add a glow effect on hover */
+.skill-image-container:hover .image-frame img {
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.3));
 }
