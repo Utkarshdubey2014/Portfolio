@@ -90,7 +90,7 @@ function Contact() {
             <a target='_blank' rel="noreferrer" href='https://github.com/Utkarshdubey2014' className='px-2 py-[7px] bg-[#333333] rounded-[50%] duration-500 ease-in-out hover:cursor-pointer hover:bg-[#000]'>
               <BiLogoGithub className={socialsLogo} />
             </a>
-            <a target='_blank' className='w-[30px] h-[30px] text-[#fff] duration-500 ease-in-out hover:cursor-pointer hover:bg-[#000]' 
+            <a target='_blank' rel="noreferrer" className='w-[30px] h-[30px] text-[#fff] duration-500 ease-in-out hover:cursor-pointer hover:bg-[#000]'
               href='https://www.instagram.com/utkarshdubey2019/'>
               <img src={insta} alt="Instagram" className={socialsLogo} />
             </a>

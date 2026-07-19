@@ -32,7 +32,7 @@ import Mn from "../assets/linkedin (1).png"
 
 import BSNL from "../assets/BSNL.png"
 import Expandable from '../components/Expandable'
-import { elitcelerInfo, ivoyantInfo, nfcInfo, Ram, tech } from '../contants/info'
+import { elitcelerInfo, ivoyantInfo, nfcInfo, Ram } from '../contants/info'
 import Contact from './Contact'
 import Blob from '../components/Blob'
 import ExperienceCard from '../components/ExperienceCard'
